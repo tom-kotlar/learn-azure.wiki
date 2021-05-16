@@ -67,7 +67,7 @@ An Azure Function App stores management information, code, and logs in Azure Sto
 
 ## Examples: 
 
-###[azure-functions-university](https://github.com/marcduiker/azure-functions-university/blob/main/lessons/README.md)
+### [Azure-functions-university](https://github.com/marcduiker/azure-functions-university/blob/main/lessons/README.md)
 
 ### [Azure serverless community library](https://www.serverlesslibrary.net/?technology=Functions%202.x%2CFunctions%201.x&language=JavaScript%2CTypeScript)
  - library of downloadable examples with ARM templates
