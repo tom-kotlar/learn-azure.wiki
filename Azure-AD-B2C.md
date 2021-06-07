@@ -33,7 +33,7 @@
 
 * [Identity protocols and Azure AD B2C custom policy deep-dive series](https://azure-ad-b2c.github.io/azureadb2ccommunity.io/training/identity-protocols-custom-policies/#top-5-use-cases-of-azure-ad-b2c)
 
-
+* [Youtube B2C Community ](https://www.youtube.com/channel/UCedcio-nR6ROKtKMDWYhZdA/videos)
 
 ***
 
