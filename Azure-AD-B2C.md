@@ -22,16 +22,16 @@
 
 ###   :octocat: Microsoft Github Repos / Sample
 
-[Azure Active Directory B2C code samples](https://docs.microsoft.com/en-us/azure/active-directory-b2c/code-samples)
-[Angular single-page application using MSAL Angular to sign-in users against Azure AD B2Cl](https://github.com/Azure-Samples/ms-identity-javascript-angular-tutorial/tree/main/1-Authentication/2-sign-in-b2c)
+* [Azure Active Directory B2C code samples](https://docs.microsoft.com/en-us/azure/active-directory-b2c/code-samples)
+* [Angular single-page application using MSAL Angular to sign-in users against Azure AD B2Cl](https://github.com/Azure-Samples/ms-identity-javascript-angular-tutorial/tree/main/1-Authentication/2-sign-in-b2c)
 
 
 ***
 
 
 ###  🌐 Azure B2C Community 
- Azure AD B2C Webinar series
-[Identity protocols and Azure AD B2C custom policy deep-dive series](https://azure-ad-b2c.github.io/azureadb2ccommunity.io/training/identity-protocols-custom-policies/#top-5-use-cases-of-azure-ad-b2c)
+
+* [Identity protocols and Azure AD B2C custom policy deep-dive series](https://azure-ad-b2c.github.io/azureadb2ccommunity.io/training/identity-protocols-custom-policies/#top-5-use-cases-of-azure-ad-b2c)
 
 
 
@@ -41,7 +41,7 @@
 
 ### 🗺️ How to
 
-[Third-Party Integrations: Microsoft](https://docs.supportpal.com/current/Third+Party+Integrations+Microsoft)
+* [Third-Party Integrations: Microsoft](https://docs.supportpal.com/current/Third+Party+Integrations+Microsoft)
 
 
 
