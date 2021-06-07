@@ -22,7 +22,7 @@
 
 ###   :octocat: Microsoft Github Repos / Sample
 
-
+[Azure Active Directory B2C code samples](https://docs.microsoft.com/en-us/azure/active-directory-b2c/code-samples)
 [Angular single-page application using MSAL Angular to sign-in users against Azure AD B2Cl](https://github.com/Azure-Samples/ms-identity-javascript-angular-tutorial/tree/main/1-Authentication/2-sign-in-b2c)
 
 
