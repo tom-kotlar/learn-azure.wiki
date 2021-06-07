@@ -8,8 +8,6 @@
 
 :tv: [Advanced use cases with Azure Active Directory B2C | Azure Active Directory](https://youtu.be/-ZmPBuMZY-Y)
 
-:tv: [Advanced use cases with Azure Active Directory B2C | Azure Active Directory](https://youtu.be/-ZmPBuMZY-Y)
-
 :tv: [How to integrate applications with Azure Active Directory](https://youtu.be/a3OOzqEh_Zw)
 
 :tv: [How to configure basic policies in Azure Active Directory B2C | Azure Active Directory](https://youtu.be/nWJ3m82536A)
