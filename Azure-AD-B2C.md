@@ -9,7 +9,7 @@
 - [Msal browser](https://www.npmjs.com/package/@azure/msal-browser)
 
 
-##  ![image](https://user-images.githubusercontent.com/76741544/178538842-e65560fd-f021-4069-826e-e76118801c55.png) Git Repos
+##  :octocat:  Git Repos
 
 
 
