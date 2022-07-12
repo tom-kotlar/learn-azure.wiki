@@ -9,7 +9,7 @@
 - [Msal browser](https://www.npmjs.com/package/@azure/msal-browser)
 
 
-##  :octocat:  Git Repos
+##  🦊 Git Repos :octocat: 
 
 
 
