@@ -25,7 +25,7 @@
 
 
 
-## :notebook: Docs
+## 📓 Docs
 
 -  [Create an Azure Active Directory B2C tenant](https://docs.microsoft.com/en-gb/azure/active-directory-b2c/tutorial-create-tenant)
 
@@ -69,7 +69,7 @@
 
 
 
-## :newspaper: Blogs
+## 📰 Blogs
 
 -  [Azure Active Directory B2C, B2B - What Makes The Difference?](https://www.predicagroup.com/blog/azure-ad-b2b-b2c-puzzled-out/)
 - [Third-Party Integrations: Microsoft](https://docs.supportpal.com/current/Third+Party+Integrations+Microsoft)
