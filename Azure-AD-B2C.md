@@ -4,15 +4,14 @@
 ## 🧰 Tools
 
 
-
-
-
 - [Msal angular Angular](https://www.npmjs.com/package/@azure/msal-angular)
 
 - [Msal browser](https://www.npmjs.com/package/@azure/msal-browser)
 
 
-##  :octocat:  Git Repos
+##  ![image](https://user-images.githubusercontent.com/76741544/178538842-e65560fd-f021-4069-826e-e76118801c55.png) Git Repos
+
+
 
 - [MSAL Angular sign-in users with AD B2C](https://github.com/Azure-Samples/ms-identity-javascript-angular-tutorial/blob/main/1-Authentication/2-sign-in-b2c/README-incremental.md)
 
