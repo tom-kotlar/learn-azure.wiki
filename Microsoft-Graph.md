@@ -16,6 +16,7 @@
 ## 📓 Docs
 
 -  [Microsoft Graph](https://learn.microsoft.com/en-gb/graph/)
+- [Microsoft Graph tutorials](https://learn.microsoft.com/en-gb/graph/tutorials)
 
 
 
