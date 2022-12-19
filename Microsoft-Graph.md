@@ -8,6 +8,8 @@
 
 ##  🦊 Git Repos :octocat: 
 
+-  [Microsoft Graph Typescript SDK](https://github.com/microsoftgraph/msgraph-sdk-javascript)
+
 
 ## 📓 Docs
 
