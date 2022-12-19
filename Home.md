@@ -9,3 +9,4 @@ Welcome to the learn-azure wiki!
 1. [Azure Storage](https://github.com/tom-kotlar/learn-azure/wiki/Azure-Storage)
 1. [Azure AD B2C](https://github.com/tom-kotlar/learn-azure/wiki/Azure-AD-B2C)
 1. [Azure Static Web App](https://github.com/tom-kotlar/learn-azure/wiki/Azure-Static-Web-App)
+1. [Azure Microsoft Graph](https://github.com/tom-kotlar/learn-azure/wiki/Microsoft-Graph)
