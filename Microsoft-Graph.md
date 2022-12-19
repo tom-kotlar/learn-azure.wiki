@@ -10,6 +10,7 @@
 
 -  [Microsoft Graph Typescript SDK](https://github.com/microsoftgraph/msgraph-sdk-javascript)
 -  [Microsoft Graph Sample Angular App](https://github.com/microsoftgraph/msgraph-sample-angularspa)
+- [Build TypeScript apps with Microsoft Graph](https://github.com/microsoftgraph/msgraph-training-typescript)
 
 
 ## 📓 Docs
