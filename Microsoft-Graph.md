@@ -7,3 +7,22 @@
 
 
 ##  🦊 Git Repos :octocat: 
+
+
+## 📓 Docs
+
+-  [Microsoft Graph](https://learn.microsoft.com/en-gb/graph/)
+
+
+
+## 🗺️ Tutorials
+
+-  :tv: [Learn Together: Building Apps with Microsoft Graph](https://www.youtube.com/live/1RRIq79a05c?feature=share)
+
+
+
+## 📰 Blogs
+
+
+
+
